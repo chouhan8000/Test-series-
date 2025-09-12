@@ -4,19 +4,19 @@
   "repository": "https://github.com/surabhai00007/Teat",
   "env": {
     "API_ID": {
-      "description": "Your Telegram API ID",
+      "description": "29731917",
       "required": true
     },
     "API_HASH": {
-      "description": "Your Telegram API Hash",
+      "description": "d0b73a75f2d12cae5b04c21044ff0148",
       "required": true
     },
     "BOT_TOKEN": {
-      "description": "Your Telegram Bot Token",
+      "description": "8389094446:AAE9k4W9C6EX9WYlMCqCmWeNInJ4HQ0d78I",
       "required": true
     },
     "ADMIN_ID": {
-      "description": "Owner/Admin Telegram User ID (as integer, e.g. 123456789)",
+      "description": "Owner/Admin Telegram User ID (8050673236)",
       "required": true
     }
   },
